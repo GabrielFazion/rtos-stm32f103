@@ -1,0 +1,31 @@
+# Keil µVision: build output
+Objects/
+Listings/
+DebugConfig/
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.sct
+*.htm
+*.dep
+*.crf
+*.d
+*.o
+*.lst
+*.iex
+*.scvd
+JLinkLog.txt
+
+# Keil: user files and backups
+*.uvguix.*
+*.bak
+*.Bak
+*.0000
+*.base@*
+
+# Operating system
+Thumbs.db
+desktop.ini
+.DS_Store
